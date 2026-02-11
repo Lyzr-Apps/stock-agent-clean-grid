@@ -1,0 +1,70 @@
+{
+  "agent_name": "Stock Analysis Agent",
+  "agent_id": "698cdecf52e6602fdc799be5",
+  "description": "Researches real-time stock prices, market news, analyst ratings, and generates comprehensive portfolio analysis with recommendations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "portfolio_summary": {
+        "total_stocks_analyzed": "number",
+        "overall_market_sentiment": "string",
+        "key_highlights": [
+          "string"
+        ]
+      },
+      "stock_analyses": [
+        {
+          "symbol": "string",
+          "company_name": "string",
+          "current_price": "string",
+          "day_performance": "string",
+          "recent_news": "string",
+          "analyst_rating": "string",
+          "price_target": "string",
+          "recommendation": "string"
+        }
+      ],
+      "market_trends": "string",
+      "actionable_recommendations": [
+        "string"
+      ],
+      "email_subject": "string",
+      "email_body": "string"
+    },
+    "timestamp": "string",
+    "analysis_date": "string"
+  },
+  "example_response": {
+    "result": {
+      "portfolio_summary": {
+        "total_stocks_analyzed": 0,
+        "overall_market_sentiment": "sample string",
+        "key_highlights": [
+          "sample string"
+        ]
+      },
+      "stock_analyses": [
+        {
+          "symbol": "sample string",
+          "company_name": "sample string",
+          "current_price": "sample string",
+          "day_performance": "sample string",
+          "recent_news": "sample string",
+          "analyst_rating": "sample string",
+          "price_target": "sample string",
+          "recommendation": "sample string"
+        }
+      ],
+      "market_trends": "sample string",
+      "actionable_recommendations": [
+        "sample string"
+      ],
+      "email_subject": "sample string",
+      "email_body": "sample string"
+    },
+    "timestamp": "sample string",
+    "analysis_date": "sample string"
+  }
+}
